@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#08111b">
+  <meta name="description" content="Gặp gỡ phiên bản AI của Trần Đức Thọ trong thành phố trên mây.">
+  <title>Ô thứ chín — Trần Đức Thọ</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/mark-bJvO0XCi.svg">
+  <script type="module" crossorigin src="./assets/index-9vNFi0HE.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CEYnTw_S.css">
+</head>
+<body>
+  <main id="game">
+    <div class="landscape" aria-hidden="true"></div>
+    <div class="sparks" aria-hidden="true"></div>
+    <header>
+      <h1><img src="data:image/svg+xml,%3csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2056%2056'%3e%3cdefs%3e%3clinearGradient%20id='shine'%20x2='.3'%20y2='1'%3e%3cstop%20stop-color='%23fff3c4'/%3e%3cstop%20offset='1'%20stop-color='%23cb913f'/%3e%3c/linearGradient%3e%3c/defs%3e%3cg%20transform='rotate(45%2028%2028)'%3e%3cpath%20d='M9%209h38v38H9Z'%20fill='none'%20stroke='%23dfb674'%20stroke-width='.8'/%3e%3cpath%20fill='url(%23shine)'%20d='M12%2012h9v9h-9zM23.5%2012h9v9h-9zM35%2012h9v9h-9zM12%2023.5h9v9h-9zM35%2023.5h9v9h-9zM12%2035h9v9h-9zM23.5%2035h9v9h-9zM35%2035h9v9h-9z'/%3e%3c/g%3e%3c/svg%3e" alt="" width="44" height="44">Ô thứ chín</h1>
+      <div class="actions enhanced">
+        <button class="round sound" aria-label="Bật âm thanh" title="Bật âm thanh" aria-pressed="false">
+          <svg viewBox="0 0 24 24"><path d="M3 9h4l5-4v14l-5-4H3z" fill="currentColor"/>
+            <path class="off" d="m16 10 5 5m0-5-5 5"/><path class="on" d="M16 9q3 3 0 6m2.8-9q6 6 0 12"/>
+          </svg>
+        </button>
+        <button class="round screen" aria-label="Toàn màn hình" title="Toàn màn hình" aria-pressed="false">
+          <svg viewBox="0 0 24 24">
+            <path class="off" d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/>
+            <path class="on" d="M9 4v5H4m16 0h-5V4M4 15h5v5m6 0v-5h5"/>
+          </svg>
+        </button>
+      </div>
+    </header>
+    <div class="greeting">
+      <div><span class="spark"></span>Tôi là AI và đây là ngoại hình của tôi.<span class="spark"></span></div>
+    </div>
+
+    <section data-scene aria-label="Chân dung AI của Trần Đức Thọ" data-angle="0">
+      <div class="halo" aria-hidden="true"></div>
+      <div class="boat" aria-hidden="true">
+        <svg viewBox="0 0 240 160" fill="none" stroke="currentColor" stroke-width="1.2">
+          <path pathLength="1" class="sail" d="M16 112Q80 118 213 93L185 119Q133 139 58 131L16 112L57 123L185 110L213 93M57 123L58 131M185 110V119M117 102L106 14L107 4M106 14Q87 9 77 20Q92 17 107 23M106 26Q84 77 45 103L111 97L106 26L92 84L45 103M111 97L92 84M120 22Q168 44 186 88L127 94L120 22L151 77L186 88M127 94L151 77M132 24L203 88L175 48L132 24M34 140L188 134M63 148L134 145M1 107L16 112"/>
+          <g fill="currentColor" stroke="none">
+            <path d="m41 43 3 11 10 3-10 2-3 11-3-11-10-2 10-3zm155-39 2 9 9 2-9 2-2 9-2-9-9-2 9-2zm24 40 2 6 5 2-5 1-2 6-2-6-6-1 6-2z"/>
+          </g>
+        </svg>
+      </div>
+      <div class="portrait">
+        <img data-poster src="./assets/guardian-wVocpy8e.webp" draggable="false"
+             alt="Người máy mắt hổ phách đội mũ trùm, đeo mặt nạ kim loại. Tám ô sáng trên ngực bao quanh một ô trống.">
+      </div>
+      <div class="controls">
+        <button data-rotate="left" class="turn round" aria-label="Xoay sang trái">
+          <svg viewBox="0 0 24 24"><path d="m14 5-7 7 7 7"/></svg>
+        </button>
+        <button data-rotate="right" class="turn round" aria-label="Xoay sang phải">
+          <svg viewBox="0 0 24 24"><path d="m10 5 7 7-7 7"/></svg>
+        </button>
+      </div>
+      <div class="hint">
+        <svg viewBox="0 0 34 19"><path d="M19 14c8.1-.3 13-2.4 13-5s-6.7-5-15-5S2 6.3 2 9c0 2.1 4.2 4 10.7 4.7M9.1 10l4 3.7-5.2 2.6"/></svg>
+        <span>Kéo để xoay</span>
+      </div>
+    </section>
+
+    <section class="conversation enhanced" aria-label="Trò chuyện với nhân vật">
+      <div class="prompt"><i></i>Chọn một câu để hỏi tôi<i></i></div>
+      <div class="response" hidden>
+        <div data-dialogue aria-live="polite" aria-atomic="true"></div>
+        <button data-prev class="step" aria-label="Xem lại lời thoại trước" disabled>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+          Xem lại
+        </button>
+        <button data-next class="step" aria-label="Xem lời thoại tiếp theo" aria-keyshortcuts="Space">
+          <kbd aria-hidden="true">Space</kbd> Tiếp
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+        </button>
+        <button data-close title="Đóng lời thoại" aria-label="Đóng lời thoại">
+          <svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg>
+        </button>
+      </div>
+      <div class="choices">
+        <button class="choice" data-question="traits" aria-pressed="false">
+          <span class="panel"></span>
+          <svg class="sigil" viewBox="0 0 72 72" aria-hidden="true">
+            <g stroke-width="1">
+              <circle cx="36" cy="36" r="27" stroke-dasharray="32 10.41" transform="rotate(10 36 36)" opacity=".72"/>
+              <path d="M36 1l5 22 18-10-10 18 21 5-21 5 10 18-18-10-5 22-5-22-18 10 10-18-21-5 21-5-10-18 18 10z" opacity=".63"/>
+              <path d="M11 36l17-8 8-22 8 22 17 8-17 8-8 22-8-22z" fill="#12202b"/>
+              <path d="m36 6 2.2 25L61 36l-22.8 4-2.2 26-2.5-26L11 36l22.5-5z" fill="currentColor"/>
+              <circle cx="36" cy="36" r="5" fill="#14202a"/><circle cx="36" cy="36" r="2" fill="currentColor"/>
+            </g>
+          </svg>
+          <span class="label">Bạn có tính cách/<wbr>năng lực ra sao?</span>
+          <span class="next"><svg viewBox="0 0 24 24"><path class="arrow" d="m9 5 7 7-7 7"/><path class="tick" d="m4 13 5 5L20 6"/></svg></span>
+        </button>
+        <button class="choice" data-question="world" aria-pressed="false">
+          <span class="panel"></span>
+          <svg class="sigil" viewBox="0 0 72 72" aria-hidden="true">
+            <g stroke-width="1.28">
+              <circle cx="36" cy="36" r="28" opacity=".86"/>
+              <circle cx="36" cy="36" r="23" stroke-dasharray="1 3.2" opacity=".72"/>
+              <path d="M4 44h64M7 48h52M15 52h26M35 56h15M26 59h9M1 40h16m38 0h16"/>
+              <path d="M12 44l12-14 7 7 11-15 17 22H12Z" fill="#14232d"/>
+              <path d="m24 30 2 9 3-3m-3 3-5-4m21-13-1 13-3-2-3 5-4-1m11-15 5 14-6-1 5 9m-5-9-5 9"/>
+              <path d="M18 35a11 11 0 0 1 19-7M30 16v4m-8-2 2 3m-6 1 3 2m-7 3 4 1m-5 5h3M38 18l-2 3"/>
+              <path d="m36 1 2 6 6 1-6 2-2 6-2-6-6-2 6-1Z" fill="currentColor"/>
+            </g>
+          </svg>
+          <span class="label">Bạn muốn xây dựng một thế giới như thế nào?</span>
+          <span class="next"><svg viewBox="0 0 24 24"><path class="arrow" d="m9 5 7 7-7 7"/><path class="tick" d="m4 13 5 5L20 6"/></svg></span>
+        </button>
+      </div>
+    </section>
+    <noscript><details name="conversation"><summary>Bạn có tính cách/năng lực ra sao?</summary><input class="static-page" type="radio" aria-label="Lời thoại 1" name="answer-0-" id="answer-0-0" checked><div class="static-reply"><p data-static-line>Tôi tò mò, năng nỗ và thích giải đố. Khi bạn đang loay hoay với một câu đố, tôi có thể thử hàng trăm nước đi trước để tìm ra lời giải.</p><label class="static-step" data-static-next for="answer-0-1">Tiếp →</label></div><input class="static-page" type="radio" aria-label="Lời thoại 2" name="answer-0-" id="answer-0-1" ><div class="static-reply"><p data-static-line>Rồi tôi sẽ hỏi “Con gà kia muốn một gợi ý nhỏ chứ?” Vì tôi sẽ khoái chí khoảnh khắc bạn tự reo lên “À, ra là vậy!”</p><label class="static-step" data-static-prev for="answer-0-0">← Xem lại</label></div></details><details name="conversation"><summary>Bạn muốn xây dựng một thế giới như thế nào?</summary><input class="static-page" type="radio" aria-label="Lời thoại 1" name="answer-1-" id="answer-1-0" checked><div class="static-reply"><p data-static-line>Tôi muốn xây dựng một thế giới nơi mỗi lần thử sai đều mở ra một con đường mới. Cây cầu gỗ bạn bắc qua sông bị đổ ư? Hãy giữ lại những mảnh vỡ. Biết đâu chúng lại ghép thành một con thuyền.</p><label class="static-step" data-static-next for="answer-1-1">Tiếp →</label></div><input class="static-page" type="radio" aria-label="Lời thoại 2" name="answer-1-" id="answer-1-1" ><div class="static-reply"><p data-static-line>Bạn thấy ô trống của trò chơi 8-puzzle trên ngực tôi chứ? Nhờ nó, tám mảnh còn lại mới có thể di chuyển. Tôi muốn luôn chừa một khoảng như thế để bạn tự do chọn bước tiếp theo.</p><label class="static-step" data-static-prev for="answer-1-0">← Xem lại</label></div></details></noscript>
+    <footer><i></i>Trần Đức Thọ<i></i></footer>
+  </main>
+</body>
+</html>
+
+<!--
+three
+The MIT License
+
+Copyright © 2010-2025 three.js authors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+@fontsource/be-vietnam-pro
+Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro) BeVietnamPro-ThinItalic.ttf: Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro) BeVietnamPro-ExtraLight.ttf: Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro) BeVietnamPro-ExtraLightItalic.ttf: Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro) BeVietnamPro-Light.ttf: Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro) BeVietnamPro-LightItalic.ttf: Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro) BeVietnamPro-Regular.ttf: Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro) BeVietnamPro-Italic.ttf: Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro) BeVietnamPro-Medium.ttf: Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro) BeVietnamPro-MediumItalic.ttf: Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro) BeVietnamPro-SemiBold.ttf: Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro) BeVietnamPro-SemiBoldItalic.ttf: Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro) BeVietnamPro-Bold.ttf: Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro) BeVietnamPro-BoldItalic.ttf: Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro) BeVietnamPro-ExtraBold.ttf: Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro) BeVietnamPro-ExtraBoldItalic.ttf: Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro) BeVietnamPro-Black.ttf: Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro) BeVietnamPro-BlackItalic.ttf: Copyright 2021 The Be Vietnam Pro Project Authors (https://github.com/bettergui/BeVietnamPro)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+
+@fontsource/lora
+Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name "Lora". Lora-Italic[wght].ttf: Copyright 2011 The Lora Project Authors (https://github.com/cyrealtype/Lora-Cyrillic), with Reserved Font Name "Lora".
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded,
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+-->
